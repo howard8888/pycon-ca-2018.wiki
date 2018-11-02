@@ -1,9 +1,13 @@
+# pycon-ca-2018
+**Classless but Ebbinghaus-polite Python Coding**
+
+
+
 ![picture of programmer who is forced to use arbitrary paradigms](https://raw.githubusercontent.com/howard8888/pycon-ca-2018/master/PHOTO-2018-10-26-07-22-16.jpg)
 
 
 
-pycon-ca-2018
-Classless but Ebbinghaus-polite Python Coding
+
 
 #HOP (Human Oriented Programming)
 
