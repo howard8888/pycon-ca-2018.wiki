@@ -3,16 +3,6 @@
 
 
 
-![picture of programmer who is forced to use arbitrary paradigms](https://raw.githubusercontent.com/howard8888/pycon-ca-2018/master/PHOTO-2018-10-26-07-22-16.jpg)
-
-
-
-
-
-#HOP (Human Oriented Programming)
-
-#--------------------------------
-
 #pragma ebbinghaus=7
 
 #Goal is to automatically reconfigure code to Ebbinghaus/Miller number the reader feels comfortable with.
